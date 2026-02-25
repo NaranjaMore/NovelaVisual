@@ -63,5 +63,5 @@ label start:
     # Finaliza el juego:
 
     return
-webotes pe dwaadwdawdawawd soy pe
+
 "QUE RIKO CACHO"
