@@ -63,5 +63,3 @@ label start:
     # Finaliza el juego:
 
     return
-
-"QUE RIKO CACHO"
